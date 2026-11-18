@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .r4os_sdk = .{
-            .url = "https://github.com/R4OSDev/r4os-sdk/archive/a5303a2a07633a21e15e1df3a42b2cf859857d02.tar.gz",
-            .hash = "r4os_sdk-0.64.226-NnPzAtVTGgK0M9MXGYBd1QLiS47zM56du7Y7wY7shiS8",
+            .url = "https://github.com/R4OSDev/r4os-sdk/archive/f79c9b5c55c7ad8fe0fc0e7fef0aef141c7399a5.tar.gz",
+            .hash = "r4os_sdk-0.64.235-NnPzAjqHGgItAfZOLSeuKltfYthVQlO3LqKn7g1gYktU",
         },
     },
     .paths = .{
